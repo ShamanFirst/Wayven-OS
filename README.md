@@ -67,3 +67,7 @@ Zarówno przy pobieraniu przez Wi-Fi, jak i instalacji z karty radio sprawdza po
 ## Wszystkie wersje
 
 [Przeglądaj historię wydań i listy zmian ↗](https://github.com/ShamanFirst/Wayven-OS/releases)
+
+## Licencja
+
+Oprogramowanie radia: [licencja Wayven OS](LICENSE.md) (po polsku i angielsku), © 2026 Wayven. Użytek prywatny w ramach licencji; użytek komercyjny i publiczny tylko po uzyskaniu i opłaceniu zezwoleń wymaganych w kraju użycia. Części innych autorów: [docs/licencje-zewnetrzne.md](docs/licencje-zewnetrzne.md); w radiu: Ustawienia → Licencja.
