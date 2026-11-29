@@ -1,61 +1,69 @@
-<p align="center">
+<h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wayven-logo-dark.svg">
-    <img src="assets/wayven-logo.svg" alt="Wayven" width="420">
-  </picture>
-</p>
+    <img src="assets/wayven-logo.svg" width="198" alt="Wayven">
+  </picture> OS
+</h1>
 
-<h3 align="center">Wayven OS: aktualizacje systemu radia preperskiego</h3>
+<p align="center"><strong>System przenośnego radia Wayven</strong><br>
+Jedno wydanie aktualizuje firmware ESP32-P4 i usługi Raspberry Pi CM5.</p>
 
 <p align="center">
-  <a href="https://github.com/ShamanFirst/Wayven-OS/releases/latest"><img alt="Najnowsza wersja" src="https://img.shields.io/github/v/release/ShamanFirst/Wayven-OS?label=najnowsza%20wersja&color=FD7304"></a>
+  <a href="https://github.com/ShamanFirst/Wayven-OS/releases/latest"><strong>Pobierz najnowsze wydanie ↗</strong></a> ·
+  <a href="#przez-wi-fi">Aktualizacja przez Wi-Fi</a> ·
+  <a href="#z-karty-microsd">Instalacja z microSD</a>
 </p>
 
----
+<p align="center">
+  <a href="assets/ekran-startowy.jpg"><img src="assets/ekran-startowy.jpg" width="720" alt="Ekran główny radia Wayven. Kafelek Ustawienia znajduje się w dolnym rzędzie po prawej stronie."></a>
+  <br><sub>Ekran główny Wayven OS. Aktualizację rozpoczniesz w Ustawieniach.</sub>
+</p>
 
 ## Co to jest
 
-**Wayven** to kompaktowe radio na trudne czasy: łączność tekstowa LoRa, mapy offline, GPS, telewizja naziemna i internetowa, radio internetowe, odbiornik SDR oraz muzyka, filmy, zdjęcia i e-booki z karty microSD, w jednej obudowie z dotykowym ekranem.
+Wayven łączy radio internetowe, odbiornik SDR, telewizję, GPS i mapy offline na jednym ekranie. Stąd pobierzesz oprogramowanie radia oraz osobne katalogi stacji i kanałów.
 
-To repozytorium przechowuje **gotowe paczki systemu** oraz cotygodniowe **listy stacji radiowych i kanałów TV** (przedwydania `radio-catalog` i `tv-catalog`). Urządzenie samo je stąd pobiera i instaluje.
+[![Najnowsza wersja Wayven OS na GitHubie](https://img.shields.io/github/v/release/ShamanFirst/Wayven-OS?label=Wayven%20OS&color=FD7304)](https://github.com/ShamanFirst/Wayven-OS/releases/latest)
 
 ## Jak zaktualizować urządzenie
 
-**Przez Wi-Fi**
+### Przez Wi-Fi
 
-1. Połącz urządzenie z Wi-Fi.
-2. Wejdź w **Ustawienia → Aktualizacja** i dotknij **Sprawdź**.
-3. Gdy pojawi się nowa wersja, przeczytaj listę zmian i dotknij **Pobierz**. Pobieranie trwa w tle, z urządzenia można w tym czasie korzystać.
-4. Dotknij **Instaluj** i potwierdź.
+1. Połącz radio z Wi-Fi i otwórz **Ustawienia → Aktualizacja**.
+2. W sekcji **Online, przez Wi-Fi** dotknij **Sprawdź**. Gdy pojawi się nowe wydanie, przeczytaj listę zmian i wybierz **Pobierz**. Podczas pobierania możesz nadal korzystać z radia.
+3. Po sprawdzeniu plików wybierz **Instaluj** i potwierdź.
 
-**Z karty pamięci (bez internetu)**
+### Z karty microSD
 
-1. Pobierz z [Releases](https://github.com/ShamanFirst/Wayven-OS/releases) wszystkie pliki wydania (`manifest.json`, `manifest.sig`, `wayven-p4-<wersja>.bin`, `wayven-cm5-<wersja>.tar.gz`).
-2. Skopiuj je do katalogu `Updates` na karcie przygotowanej przez Wayven i włóż kartę do urządzenia.
-3. W **Ustawienia → Aktualizacja** dotknij **Z karty**.
+1. Na komputerze otwórz [najnowsze wydanie systemu](https://github.com/ShamanFirst/Wayven-OS/releases/latest). Z sekcji **Assets** pobierz wszystkie cztery [pliki wydania](#co-jest-w-wydaniu).
+2. Skopiuj je razem do katalogu `Updates` na karcie przygotowanej przez Wayven. Włóż kartę do radia.
+3. Otwórz **Ustawienia → Aktualizacja**. W sekcji **Z karty pamięci, bez internetu** wybierz **Sprawdź kartę**, a następnie **Wczytaj z karty**.
+4. Po sprawdzeniu plików wybierz **Instaluj** i potwierdź.
 
-Na ekranie widać, co się dzieje, i przewidywany czas do końca. **Do końca aktualizacji nie wyłączaj urządzenia.** Na koniec uruchamia się ono ponownie z nową wersją i pokazuje, jak poszła aktualizacja.
-
-<p align="center">
-  <img src="assets/jak-dziala-aktualizacja.svg" alt="Wydanie, pobranie przez Wi-Fi, sprawdzenie podpisu, instalacja" width="900">
-</p>
+> [!IMPORTANT]
+> Podczas instalacji pozostaw radio włączone. Na ekranie zobaczysz postęp i przewidywany czas do końca. Po ponownym uruchomieniu radio pokaże wynik aktualizacji.
 
 ## Co jest w wydaniu
 
-| Plik | Do czego służy |
+Każde wydanie systemu zawiera cztery pliki. Przy instalacji z karty wszystkie muszą pochodzić z tej samej wersji.
+
+| Plik | Zawartość |
 |---|---|
-| `manifest.json` | numer wersji, lista zmian, rozmiary i sumy kontrolne plików |
-| `manifest.sig` | podpis cyfrowy opisu wydania |
-| `wayven-p4-<wersja>.bin` | system ekranu (ESP32-P4) |
-| `wayven-cm5-<wersja>.tar.gz` | usługi komputera pokładowego (Raspberry Pi CM5): mapy, telewizja naziemna i internetowa, SDR |
+| `manifest.json` | Numer wersji, lista zmian, rozmiary plików i sumy kontrolne. |
+| `manifest.sig` | Podpis cyfrowy manifestu, który radio sprawdza przed instalacją. |
+| `wayven-p4-<wersja>.bin` | Firmware ESP32-P4 odpowiedzialny za ekran i interfejs radia. |
+| `wayven-cm5-<wersja>.tar.gz` | Pakiet usług Raspberry Pi CM5, m.in. do odbioru SDR, telewizji i map. |
+
+## Katalogi radia i telewizji
+
+Lista stacji radia internetowego i lista kanałów IPTV mają własne cotygodniowe wydania. Radio pobiera te katalogi niezależnie od aktualizacji systemu.
+
+[Stacje radiowe](https://github.com/ShamanFirst/Wayven-OS/releases/tag/radio-catalog) · [Kanały telewizyjne](https://github.com/ShamanFirst/Wayven-OS/releases/tag/tv-catalog)
 
 ## Bezpieczeństwo aktualizacji
 
-- **Tylko podpisane paczki.** Urządzenie sprawdza podpis cyfrowy każdego wydania. Paczki bez ważnego podpisu się nie instalują.
-- **Sumy kontrolne.** Każdy plik jest sprawdzany po pobraniu. Uszkodzony plik nie zostanie zainstalowany.
-- **Powrót do poprzedniej wersji.** Jeśli nowy system ekranu nie wystartuje poprawnie, urządzenie samo wraca do poprzedniego. To samo dotyczy usług CM5: gdy nowe nie odpowiadają, wraca poprzednia wersja.
-- **Tylko przez Wi-Fi albo z karty.** Urządzenie pobiera aktualizacje wyłącznie przez własne połączenie Wi-Fi albo czyta je z własnej karty pamięci; podpis sprawdza w obu przypadkach.
+Zarówno przy pobieraniu przez Wi-Fi, jak i instalacji z karty radio sprawdza podpis wydania i sumy kontrolne plików. Najpierw instaluje usługi CM5, następnie firmware P4. Jeśli nowy system ekranu nie przejdzie kontroli po uruchomieniu, P4 wraca do poprzedniej wersji. Instalator CM5 również przywraca poprzednie usługi, gdy nowe nie przejdą kontroli działania.
 
 ## Wszystkie wersje
 
-Lista wydań z opisem zmian: [Releases](https://github.com/ShamanFirst/Wayven-OS/releases).
+[Przeglądaj historię wydań i listy zmian ↗](https://github.com/ShamanFirst/Wayven-OS/releases)
