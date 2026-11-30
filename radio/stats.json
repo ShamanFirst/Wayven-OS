@@ -1,21 +1,21 @@
 {
- "rb_input": 53242,
- "wd_input": 1227,
+ "rb_input": 53561,
+ "wd_input": 1231,
  "dropped": {
-  "codec": 49,
-  "aac": 14719,
-  "hls": 1781,
-  "url": 578,
+  "codec": 48,
+  "aac": 14775,
+  "hls": 1768,
+  "url": 584,
   "name": 0,
-  "tls": 294
+  "tls": 299
  },
- "wd_matched": 240,
- "wd_added": 23,
- "entries_after_filter": 35844,
- "stations": 31212,
- "variants_total": 31741,
- "multi_variant_stations": 469,
- "stations_written": 28830,
- "countries": 218,
- "bytes": 1454430
+ "wd_matched": 236,
+ "wd_added": 26,
+ "entries_after_filter": 36113,
+ "stations": 31455,
+ "variants_total": 31993,
+ "multi_variant_stations": 477,
+ "stations_written": 28961,
+ "countries": 219,
+ "bytes": 1462062
 }
