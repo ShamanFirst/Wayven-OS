@@ -2,7 +2,7 @@
 
 Spis oprogramowania, czcionek i danych innych autorów, które wchodzą w skład radia Wayven albo z których radio korzysta. Te części podlegają swoim licencjom; [licencja Wayven OS](../LICENSE.md) ich nie ogranicza (punkt 8). Ten sam spis, w skrócie, jest w radiu: Ustawienia → Licencja.
 
-Stan: 3 grudnia 2026 r. (kod po wydaniu 0.9.15). Przy dodaniu biblioteki, czcionki albo źródła danych dopisz je tutaj i w firmware radia.
+Stan: Wayven OS 0.9.16, 3 grudnia 2026 r. Przy dodaniu biblioteki, czcionki albo źródła danych dopisz je tutaj i w firmware radia.
 
 ## Ekran radia (ESP32-P4) i moduł Wi-Fi (ESP32-C6)
 

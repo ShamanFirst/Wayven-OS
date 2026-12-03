@@ -25,6 +25,15 @@ Wayven łączy radio internetowe, odbiornik SDR, telewizję, GPS i mapy offline 
 
 [![Najnowsza wersja Wayven OS na GitHubie](https://img.shields.io/github/v/release/ShamanFirst/Wayven-OS?label=Wayven%20OS&color=FD7304)](https://github.com/ShamanFirst/Wayven-OS/releases/latest)
 
+## Pierwsze uruchomienie i języki
+
+Od wersji 0.9.16 nowe urządzenie prowadzi przez kreator: kraj, język, strefa czasowa, Wi-Fi, karta pamięci, aktualizacja, mapa kraju i kanały TV. Interfejs i strona WWW radia działają po polsku, angielsku, niemiecku, francusku, włosku, hiszpańsku, niderlandzku, rosyjsku i grecku. Klawiatura ekranowa ma układ wybranego kraju.
+
+W **Ustawienia → System** zapiszesz kopię ustawień na karcie microSD i ją przywrócisz. Kreator też proponuje przywrócenie, gdy na karcie jest kopia. Map w kopii nie ma.
+
+> [!WARNING]
+> **Ustawienia fabryczne** kasują ustawienia oraz pobrane mapy. Karta microSD pozostaje bez zmian.
+
 ## Jak zaktualizować urządzenie
 
 ### Przez Wi-Fi
