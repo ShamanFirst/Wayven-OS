@@ -2,7 +2,7 @@
 
 Spis oprogramowania, czcionek i danych innych autorów, które wchodzą w skład radia Wayven albo z których radio korzysta. Te części podlegają swoim licencjom; [licencja Wayven OS](../LICENSE.md) ich nie ogranicza (punkt 8). Ten sam spis, w skrócie, jest w radiu: Ustawienia → Licencja.
 
-Stan: Wayven OS 0.9.7, 29 listopada 2026 r. Przy dodaniu biblioteki, czcionki albo źródła danych dopisz je tutaj i w firmware radia.
+Stan: 3 grudnia 2026 r. (kod po wydaniu 0.9.15). Przy dodaniu biblioteki, czcionki albo źródła danych dopisz je tutaj i w firmware radia.
 
 ## Ekran radia (ESP32-P4) i moduł Wi-Fi (ESP32-C6)
 
@@ -15,6 +15,8 @@ Stan: Wayven OS 0.9.7, 29 listopada 2026 r. Przy dodaniu biblioteki, czcionki al
 | esp_audio_codec (MP3, AAC, Vorbis, Opus, FLAC), esp_new_jpeg | Espressif Systems | Espressif Modified MIT: tylko z układami Espressif, także komercyjnie |
 | libpng 1.6, zlib, QOI | Glenn Randers-Pehrson i in.; Jean-loup Gailly, Mark Adler; Dominic Szablewski | licencja libpng; licencja zlib; MIT |
 | Czcionka Montserrat | Julieta Ulanovsky i in. | SIL Open Font License 1.1 |
+| Czcionka Manrope (litery greckie dołączone do czcionek interfejsu) | Mikhail Sharanda i in. | SIL Open Font License 1.1 |
+| Flagi państw w kreatorze (flag-icons) | Panayiotis Lipiridis | MIT |
 | Czcionki Noto (greka, cyrylica, CJK, arabski, hebrajski, tajski, pisma indyjskie, emoji) | Google i in. | SIL Open Font License 1.1 |
 
 ## Komputer pokładowy (Raspberry Pi CM5)
