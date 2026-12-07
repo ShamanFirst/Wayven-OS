@@ -1,8 +1,8 @@
 {
- "version": "2026.11.30.1329",
- "date": "2026-11-30",
- "stations": 28961,
- "countries": 219,
- "size": 1462062,
- "sha256": "87c1748bca364b6800811051c018acce8ece0689b67fcb0f476c9c056d007726"
+ "version": "2026.12.07.1311",
+ "date": "2026-12-07",
+ "stations": 34060,
+ "countries": 230,
+ "size": 1689869,
+ "sha256": "9e167dfda6cb604ceeb1bf2bfc3dc0c00cb4475115803c2898c5e2b3897442cc"
 }
