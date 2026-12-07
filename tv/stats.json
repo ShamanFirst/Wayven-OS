@@ -1,21 +1,21 @@
 {
- "streams_in": 19451,
- "channels_in": 31983,
+ "streams_in": 19374,
+ "channels_in": 32062,
  "left_out": {
-  "no_channel": 2393,
-  "unknown_channel": 25,
-  "closed": 97,
+  "no_channel": 2271,
+  "unknown_channel": 23,
+  "closed": 92,
   "protocol": 16,
   "adult_or_blocked": 3
  },
- "checked": 16917,
- "working": 12000,
- "entries": 11427,
- "entries_working": 8671,
- "with_wikidata": 2565,
- "with_logo": 11109,
+ "checked": 16969,
+ "working": 12304,
+ "entries": 11439,
+ "entries_working": 8721,
+ "with_wikidata": 2534,
+ "with_logo": 11111,
  "countries": 181,
- "bytes": 709900,
- "bytes_raw": 4025461,
- "version": "2026.11.30.1437"
+ "bytes": 707609,
+ "bytes_raw": 4013341,
+ "version": "2026.12.07.1421"
 }
